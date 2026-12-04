@@ -12,7 +12,7 @@ On several Asus laptops (such as the ROG Strix G713PV series and related models)
 
 This instability is triggered by default `PowerSettings` subkeys created in the Windows Registry by high-definition audio drivers, leading to ACPI driver state mismatches. Additionally:
 - Strict default GPU TDR (Timeout Detection and Recovery) delays trigger display driver resets during power state shifts.
-- Intermittent `winlogon.exe` / `userinit.exe` application crashes cause black screens upon logon or sleep exit, e.g. steam client. 
+- Intermittent `winlogon.exe` / `userinit.exe` application crashes cause black screens upon logon or sleep exit, e.g. due to steam client. 
 - Background services like `GameInputRedistService` or inadequate hibernation file sizing (`hiberfile.sys`) contribute to sleep resume freezes.
 
 ## 💡 The Solution
